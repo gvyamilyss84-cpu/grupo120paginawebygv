@@ -1,0 +1,95 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Maravilloso Mundo de las Flores</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #5cb85c;
+            color: white;
+            padding: 1em 0;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #5cb85c;
+        }
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        footer {
+            text-align: center;
+            padding: 1em 0;
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>El Maravilloso Mundo de las Flores</h1>
+        <p>Descubre la belleza y diversidad de las flores</p>
+    </header>
+
+    <section>
+        <h2>¿Por qué amamos las flores?</h2>
+        <img src="https://images.unsplash.com/photo-1603386406017-d1c06597364f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Flores Variadas">
+        <p>Las flores han sido símbolos de amor, belleza y celebración durante siglos. Su diversidad en colores, formas y fragancias las hace únicas y especiales.</p>
+        <ul>
+            <li>Alegran nuestros días</li>
+            <li>Son perfectas para regalar</li>
+            <li>Embellecen cualquier espacio</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Tipos de Flores Populares</h2>
+        <img src="https://images.unsplash.com/photo-1563011368-81640184330a?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tipos de Flores">
+        <p>Existen miles de especies de flores, cada una con sus propias características y significados. Aquí te presentamos algunas de las más populares:</p>
+        <ul>
+            <li>Rosas: Símbolo de amor y pasión.</li>
+            <li>Lirios: Representan pureza y elegancia.</li>
+            <li>Girasoles: Simbolizan alegría y vitalidad.</li>
+            <li>Margaritas: Expresan inocencia y sencillez.</li>
+            <li>Tulipanes: Significan amor perfecto y prosperidad.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Cuidados Básicos para tus Flores</h2>
+        <img src="https://images.unsplash.com/photo-1558127618-c4691b275094?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Cuidado de Flores">
+        <p>Para mantener tus flores frescas y hermosas por más tiempo, sigue estos consejos:</p>
+        <ul>
+            <li>Corta los tallos en diagonal antes de colocarlas en agua.</li>
+            <li>Cambia el agua cada dos días.</li>
+            <li>Retira las hojas que queden sumergidas en el agua.</li>
+            <li>Evita exponerlas a la luz solar directa y a fuentes de calor.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2025 El Maravilloso Mundo de las Flores</p>
+    </footer>
+
+</body>
+</html>
